@@ -1,4 +1,4 @@
-# My Playground Reposotory for Learning Web Development
+# My Playground Repository for Learning Web Development
 
 This is the repository for my Playground project.
 
