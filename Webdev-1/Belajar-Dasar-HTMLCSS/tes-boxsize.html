@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    
+    .container {
+      width: 320px;
+      border: 2px dashed black;
+      margin-bottom: 20px;
+    }
+
+    .box-default {
+      width: 300px;
+      padding: 40px;
+      border: 40px solid red;
+      background: lightcoral;
+    }
+
+    html {
+      box-sizing: border-box;
+    }
+    *, *::before, *::after {
+      box-sizing: inherit;
+    }
+
+    .box-border {
+      width: 300px;
+      padding: 40px;
+      border: 40px solid green;
+      background: lightgreen;
+    }
+  </style>
+</head>
+<body>
+    
+  <div class="container">
+    <div class="box-default">
+      ❌ Default box-sizing
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="box-border">
+      ✅ border-box
+    </div>
+  </div>
+
+</body>
+</html>

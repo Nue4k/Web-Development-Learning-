@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Z-Index Demo</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .scene {
+      position: relative;
+      width: 400px;
+      height: 300px;
+      border: 2px dashed rgba(255, 255, 255, 0.4);
+    }
+
+    .box {
+      position: absolute;
+      width: 180px;
+      height: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-top: 10px;
+      font-weight: bold;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .box-a {
+      top: 40px;
+      background: rgba(239, 68, 68, 0.9);
+      z-index: 1;
+    }
+
+    .box-b {
+      top: 80px;
+      background: rgba(59, 130, 246, 0.9);
+      z-index: 2;
+    }
+
+    .box-c {
+      top: 120px;
+      background: rgba(34, 197, 94, 0.9);
+      z-index: 3;
+    }
+
+    /* HOVER EFFECT */
+    .box:hover {
+      z-index: 10;                 /* GO TO FRONT */
+      transform: scale(1.05);      /* little pop */
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.9);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scene">
+    <div class="box box-a">Box 1</div>
+    <div class="box box-b">Box 2</div>
+    <div class="box box-c">Box 3</div>
+  </div>
+
+</body>
+</html>
